@@ -6,4 +6,4 @@ Esse documento tem como objetivo apresentar e descrever o projeto final, fornece
 
 **Value Proposition Canvas**
 
-**App Map**
+**[App Map](https://github.com/RodrigoAntunesEDM/ProjetoFinal/wiki/App-Map-da-Solu%C3%A7%C3%A3o)**
