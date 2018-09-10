@@ -1,1 +1,1 @@
-![](c:/Users/RodrigoAntunes/Documents/artefatos/vpc.jpeg)Teste
+Teste
