@@ -2,7 +2,7 @@
 Para os consumidores que possuem a necessidade de comprar produtos de confeitarias como doces e salgados de uma forma prática e fácil a Qdoçura disponibiliza seu App para suprir essa necessidade a partir de seu smartphone, nos diferenciando dos demais por darmos a facilidade do cliente conhecer nossos produtos, promoções e encomendá-los sem atrito, com agilidade, de qualquer lugar a qualquer momento, dando a ele uma experiência diferenciada.
 
 # Backlog do Produto
-
+![](https://github.com/RodrigoAntunesEDM/ProjetoFinal/blob/master/backlog.png)
 
 # Sprints do Projeto
 
